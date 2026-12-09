@@ -1,7 +1,7 @@
 {
-  "versionCode": 64,
-  "versionName": "7.4",
-  "apkUrl": "https://github.com/ndrmodapk/ndrtv/releases/download/v7.4/NDR-TV-v7.4.apk",
-  "notes": "• Mode latar belakang di bawah Tentang Aplikasi\n• Tombol Pause dan Berhenti di status bar\n• Perbaikan Play setelah Pause\n• Log crash tersimpan di internal HP",
-  "notes_en": "• Background mode below About App\n• Pause and Stop buttons in the status bar\n• Fixed Play after Pause\n• Crash log saved to phone storage"
+  "versionCode": 65,
+  "versionName": "7.4.1",
+  "apkUrl": "https://github.com/ndrmodapk/ndrtv/releases/download/v7.4.1/NDR-TV-v7.4.1.apk",
+  "notes": "• Perbaikan impor file IPTV\n• Saluran 1 dan Saluran 2 tidak lagi menjadi tujuan impor",
+  "notes_en": "• Fixed IPTV file import\n• Channel 1 and Channel 2 are no longer import destinations"
 }
