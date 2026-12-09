@@ -1,7 +1,7 @@
 {
-  "versionCode": 65,
-  "versionName": "7.4.1",
-  "apkUrl": "https://github.com/ndrmodapk/ndrtv/releases/download/v7.4.1/NDR-TV-v7.4.1.apk",
-  "notes": "• Perbaikan impor file IPTV\n• Saluran 1 dan Saluran 2 tidak lagi menjadi tujuan impor",
-  "notes_en": "• Fixed IPTV file import\n• Channel 1 and Channel 2 are no longer import destinations"
+  "versionCode": 66,
+  "versionName": "7.4.2",
+  "apkUrl": "https://github.com/ndrmodapk/ndrtv/releases/download/v7.4.2/NDR-TV-v7.4.2.apk",
+  "notes": "• Folder baru muncul di posisi paling kanan\n• Perbaikan geser folder agar saluran tidak berubah",
+  "notes_en": "• New folders appear at the far right\n• Fixed moving folders so channels do not change"
 }
