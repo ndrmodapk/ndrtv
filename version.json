@@ -1,7 +1,7 @@
 {
-  "versionCode": 66,
-  "versionName": "7.4.2",
-  "apkUrl": "https://github.com/ndrmodapk/ndrtv/releases/download/v7.4.2/NDR-TV-v7.4.2.apk",
-  "notes": "• Folder baru muncul di posisi paling kanan\n• Perbaikan geser folder agar saluran tidak berubah",
-  "notes_en": "• New folders appear at the far right\n• Fixed moving folders so channels do not change"
+  "versionCode": 67,
+  "versionName": "7.5",
+  "apkUrl": "https://github.com/ndrmodapk/ndrtv/releases/download/v7.5/NDR-TV-v7.5.apk",
+  "notes": "• Perbaikan bug.\n• Update mode mini player di dalam aplikasi.\n• Saat mode mini player aktif di aplikasi menekan tombol home akan menampilkan mode PiP di layar hp.\n• Perbaikan celah keamanan yang mengakibatkan pemblokiran play protect.",
+  "notes_en": "• Bug fixes.\n• Updated in-app mini player mode.\n• When mini player mode is active in the app, pressing the Home button will show PiP mode on the phone screen.\n• Fixed a security issue that caused Play Protect blocking."
 }
