@@ -1,7 +1,1 @@
-{
-  "versionCode": 67,
-  "versionName": "7.5",
-  "apkUrl": "https://github.com/ndrmodapk/ndrtv/releases/download/v7.5/NDR-TV-v7.5.apk",
-  "notes": "• Perbaikan bug.\n• Update mode mini player di dalam aplikasi.\n• Saat mode mini player aktif di aplikasi menekan tombol home akan menampilkan mode PiP di layar hp.\n• Perbaikan celah keamanan yang mengakibatkan pemblokiran play protect.",
-  "notes_en": "• Bug fixes.\n• Updated in-app mini player mode.\n• When mini player mode is active in the app, pressing the Home button will show PiP mode on the phone screen.\n• Fixed a security issue that caused Play Protect blocking."
-}
+{"apkUrl":"https://github.com/ndrmodapk/ndrtv/releases/download/v7.6/NDR-TV-v7.6.apk","notes":"• Memperbaiki posisi daftar saluran saat kembali dari pemutaran agar tetap berada di posisi terakhir.\n• Saat streaming macet di halaman pemutaran, NDR TV mencoba menyambung ulang maksimal 30 detik dengan refresh stream tiap 10 detik.\n• Jika setelah 30 detik belum lancar, muncul notifikasi Jaringan streaming macet dengan pilihan Kembali atau Coba Lagi.\n• Kualitas yang dikunci tidak pernah diturunkan otomatis; penurunan resolusi hanya pada pilihan Otomatis.","notes_en":"• Fixed the channel list position when returning from playback so it stays at the last position.\n• When streaming stalls on the playback page, NDR TV tries to reconnect for up to 30 seconds, refreshing the stream every 10 seconds.\n• If playback is still not smooth after 30 seconds, a Streaming network stalled notification appears with Back or Try Again options.\n• Locked quality is never lowered automatically; resolution lowering only happens with the Auto option.","versionCode":68,"versionName":"7.6"}
