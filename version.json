@@ -1,7 +1,7 @@
 {
   "apkUrl": "https://github.com/ndrmodapk/ndrtv/releases/download/v7.8/NDR.TV.v7.8_iptv_indo.apk",
-  "notes": "• Pembaruan aplikasi kini dapat memilih versi IPTV Indo atau No IPTV.\n• Varian IPTV Indo kini termasuk setting bawaan yang langsung diterapkan pada install baru.\n• Header Pembaruan Aplikasi diperbarui menjadi kapital kuning dengan latar hitam transparan.\n• Penjelasan perizinan notifikasi ditambahkan untuk mode PiP dan bermain di latar belakang.",
-  "notes_en": "• App updates can now choose between the IPTV Indo and No IPTV versions.\n• The IPTV Indo variant now includes built-in settings applied automatically on a fresh install.\n• The App Updates header has been refreshed in bold yellow capitals on a transparent black background.\n• A notification permission explanation has been added for PiP mode and background playback.",
+  "notes": "• Pembaruan keamanan dan beberapa patch bug.\n• Pembaruan tampilan layout, tema, logo menu, dan lain-lain.\n• Penambahan perizinan notifikasi agar mode latar belakang dan PIP berjalan normal.\n• Tersedia varian IPTV indo (tersedia saluran indonesia) & varian NO IPTV tidak ada channel sama sekali.",
+  "notes_en": "• Security updates and several bug fixes.\n• Updated layout, theme, menu logo, and more.\n• Added notification permission so background mode and PiP run normally.\n• Available in IPTV Indo variant (Indonesian channels included) & NO IPTV variant with no channels at all.",
   "versionCode": 70,
   "versionName": "7.8",
   "apkUrlIptv": "https://github.com/ndrmodapk/ndrtv/releases/download/v7.8/NDR.TV.v7.8_iptv_indo.apk",
