@@ -1,0 +1,9 @@
+{
+  "versionCode": 108,
+  "versionName": "8.0",
+  "apkUrl": "https://github.com/ndrmodapk/ndrtv/releases/download/v8.0/NDR.TV.v8.0.apk",
+  "apkUrlIptv": "https://github.com/ndrmodapk/ndrtv/releases/download/v8.0/NDR.TV.v8.0.apk",
+  "apkUrlNoIptv": "https://github.com/ndrmodapk/ndrtv/releases/download/v8.0/NDR.TV.v8.0.apk",
+  "notes": "• Perbaikan beberapa bug dan patch keamanan\n• Penambahan fitur swipe untuk brightness dan suara saat pemutaran video streaming\n• Pembaruan desain tampilan menjadi lebih menarik dan kesan 3D lebih elegan\n• Auto Sync EPG: unduh EPG + logo, nama channel diperbarui otomatis, channel mati diganti yang hidup",
+  "notes_en": "• Bug fixes and security patches\n• Added swipe gestures for brightness and volume during video streaming\n• Refreshed design with a more elegant 3D look\n• Auto Sync EPG: downloads EPG + logos, channel names auto-updated, dead channels replaced with working ones"
+}
