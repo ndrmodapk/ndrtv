@@ -1,9 +1,0 @@
-{
-  "apkUrl": "https://github.com/ndrmodapk/ndrtv/releases/download/v7.9/NDR.TV.v7.9_iptv_indo.apk",
-  "notes": "• Pembaruan keamanan dan beberapa patch bug.\n• Pembaruan tampilan layout, tema, logo menu, dan lain-lain.\n• Penambahan perizinan notifikasi agar mode latar belakang dan PIP berjalan normal.\n• Tersedia varian IPTV indo (tersedia saluran indonesia) & varian NO IPTV tidak ada channel sama sekali.",
-  "notes_en": "• Security updates and several bug fixes.\n• Updated layout, theme, menu logo, and more.\n• Added notification permission so background mode and PiP run normally.\n• Available in IPTV Indo variant (Indonesian channels included) & NO IPTV variant with no channels at all.",
-  "versionCode": 71,
-  "versionName": "7.9",
-  "apkUrlIptv": "https://github.com/ndrmodapk/ndrtv/releases/download/v7.9/NDR.TV.v7.9_iptv_indo.apk",
-  "apkUrlNoIptv": "https://github.com/ndrmodapk/ndrtv/releases/download/v7.9/NDR.TV.v.7.9_no_iptv.apk"
-}
