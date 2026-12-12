@@ -1,9 +1,0 @@
-{
-  "versionCode": 85,
-  "versionName": "7.9",
-  "apkUrl": "https://github.com/ndrmodapk/ndrtv/releases/download/v7.9/NDR.TV.v7.9.apk",
-  "apkUrlIptv": "https://github.com/ndrmodapk/ndrtv/releases/download/v7.9/NDR.TV.v7.9.apk",
-  "apkUrlNoIptv": "https://github.com/ndrmodapk/ndrtv/releases/download/v7.9/NDR.TV.v7.9.apk",
-  "notes": "• Auto Sync EPG: unduh EPG + logo, nama channel diperbarui otomatis, channel mati diganti yang hidup\n• Semua kapsul tampilan 3D mewah elegan\n• Menu pemutaran landscape hitam transparan 3D, fit semua resolusi\n• Pembaruan dibuka di browser, unduh dan pasang manual",
-  "notes_en": "• Auto Sync EPG: downloads EPG + logos, channel names auto-updated, dead channels replaced with working ones\n• All capsules in elegant 3D\n• Landscape playback menu in transparent black 3D, fits all resolutions\n• Updates open in browser, download and install manually"
-}
