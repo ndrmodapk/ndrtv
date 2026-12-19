@@ -1,9 +1,9 @@
 {
-  "versionCode": 118,
-  "versionName": "8.1",
-  "apkUrl": "https://github.com/ndrmodapk/ndrtv/releases/download/v8.1/NDR.TV.v8.1.apk",
-  "apkUrlIptv": "https://github.com/ndrmodapk/ndrtv/releases/download/v8.1/NDR.TV.v8.1.apk",
-  "apkUrlNoIptv": "https://github.com/ndrmodapk/ndrtv/releases/download/v8.1/NDR.TV.v8.1.apk",
+  "versionCode": 119,
+  "versionName": "8.2",
+  "apkUrl": "https://github.com/ndrmodapk/ndrtv/releases/download/v8.2/NDR.TV.v8.2.apk",
+  "apkUrlIptv": "https://github.com/ndrmodapk/ndrtv/releases/download/v8.2/NDR.TV.v8.2.apk",
+  "apkUrlNoIptv": "https://github.com/ndrmodapk/ndrtv/releases/download/v8.2/NDR.TV.v8.2.apk",
   "notes": "• Migrasi penuh ke Kotlin, performa dan stabilitas ditingkatkan\n• Semua fitur, desain, playlist, EPG, dan data pengguna tetap utuh\n• Install menimpa versi sebelumnya tanpa menghapus data",
   "notes_en": "• Fully migrated to Kotlin with improved performance and stability\n• All features, design, playlists, EPG, and user data remain intact\n• Install over the previous version without clearing data"
 }
