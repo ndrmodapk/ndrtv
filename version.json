@@ -4,6 +4,9 @@
   "versionCode": 119,
   "apkUrl": "https://github.com/ndrmodapk/ndrtv/releases/download/v8.2/NDR.TV.v8.2.include.IPTV.indo.apk",
   "apkSize": "6.18MB",
-  "changelog": "Menambahkan channel iptv indo yang di tanam permanen ke dalam aplikasi.",
+  "changelog": "Menambahkan channel iptv indo yang di tanam permanen ke dalam aplikasi",
+  "notes": "Menambahkan channel iptv indo yang di tanam permanen ke dalam aplikasi",
+  "notes_en": "Menambahkan channel iptv indo yang di tanam permanen ke dalam aplikasi",
+  "whatsNew": "Menambahkan channel iptv indo yang di tanam permanen ke dalam aplikasi",
   "forceUpdate": true
 }
