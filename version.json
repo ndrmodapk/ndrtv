@@ -1,12 +1,1 @@
-{
-  "appName": "ndrtv",
-  "versionName": "8.2",
-  "versionCode": 119,
-  "apkUrl": "https://github.com/ndrmodapk/ndrtv/releases/download/v8.2/NDR.TV.v8.2.include.IPTV.indo.apk",
-  "apkSize": "6.18MB",
-  "changelog": "Menambahkan channel iptv indo yang di tanam permanen ke dalam aplikasi",
-  "notes": "Menambahkan channel iptv indo yang di tanam permanen ke dalam aplikasi",
-  "notes_en": "Added permanent channel iptv indonesian in app",
-  "whatsNew": "Menambahkan channel iptv indo yang di tanam permanen ke dalam aplikasi",
-  "forceUpdate": true
-}
+{"apkUrl":"https://github.com/ndrmodapk/ndrtv/releases/download/v8.3/NDR.TV.v8.3.apk","apkUrlIptv":"https://github.com/ndrmodapk/ndrtv/releases/download/v8.3/NDR.TV.v8.3.apk","apkUrlNoIptv":"https://github.com/ndrmodapk/ndrtv/releases/download/v8.3/NDR.TV.v8.3.apk","notes":"• Pemutar video baru ExoPlayer/Media3: channel yang sebelumnya susah dibuka atau berhenti di \"Menyambung ulang…\" kini jauh lebih mudah diputar (HLS, DASH, RTSP)\n• Dukungan header khusus per saluran dari playlist (User-Agent, Referer, Cookie)\n• Impor ulang playlist agar header saluran terbaca\n• Tampilan dan fitur lain tidak berubah\n• Install menimpa versi sebelumnya tanpa menghapus data","notes_en":"• New ExoPlayer/Media3 video player: channels that were hard to open or stuck on \"Reconnecting…\" now play much more reliably (HLS, DASH, RTSP)\n• Per-channel HTTP header support from playlists (User-Agent, Referer, Cookie)\n• Re-import your playlist so channel headers are picked up\n• Design and other features unchanged\n• Install over the previous version without clearing data","versionCode":120,"versionName":"8.3"}
