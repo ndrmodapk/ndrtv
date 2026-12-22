@@ -1,21 +1,11 @@
 {
-  "appName": "ndrtv",
+  "appName": "NDR TV",
   "versionName": "8.3",
   "versionCode": 120,
   "apkUrl": "https://github.com/ndrmodapk/ndrtv/releases/download/v8.3/NDR-TV-v8.3-include-channel-indo.apk",
   "apkSize": "8.26MB",
-  "changelog": "• Integrated ExoPlayer/Media3 for more powerful and stable streaming playback, with full support for HLS, DASH, and RTSP.
-• Replaced the default Android video player for improved performance.
-
-*Important Note:*
-Please uninstall v8.2 before installing this version, as it is signed with a different keystore and may cause an installation conflict.",
-  "notes": "• Menanamkan ExoPlayer/Media3 kedalam player, sekarang sudah tidak lagi menggunakan video pemutar bawaan android yang kurang bagus, Exoplayer ini lebih powerfull untuk menyetel siaran streaming, lengkap dengan dukungan fitur HLS/DASH/RTSP
-
-• Setelah mendownload segera uninstall Versi v8.2 yang dulu pernah di install, karena aplikasi ini di sign dengan keystore berbeda jadi akan bentrok jika di install.",
-  "notes_en": "• Integrated ExoPlayer/Media3 for more powerful and stable streaming playback, with full support for HLS, DASH, and RTSP.
-• Replaced the default Android video player for improved performance.
-
-*Important Note:*
-Please uninstall v8.2 before installing this version, as it is signed with a different keystore and may cause an installation conflict.",
+  "changelog": "App update",
+  "notes": "• Menanamkan ExoPlayer/Media3 kedalam player, sekarang sudah tidak lagi menggunakan video pemutar bawaan android yang kurang bagus, Exoplayer ini lebih powerfull untuk menyetel siaran streaming, lengkap dengan dukungan fitur HLS/DASH/RTSP\n\n• Setelah mendownload segera uninstall Versi v8.2 yang dulu pernah di install, karena aplikasi ini di sign dengan keystore berbeda jadi akan bentrok jika di install.",
+  "notes_en": "• Integrated ExoPlayer/Media3 for more powerful and stable streaming playback, with full support for HLS, DASH, and RTSP.\n\n• Replaced the default Android video player for improved performance.\n\nImportant Note :\nPlease uninstall v8.2 before installing this version, as it is signed with a different keystore and may cause an installation conflict.",
   "forceUpdate": true
 }
