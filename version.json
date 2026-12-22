@@ -5,8 +5,8 @@
   "apkUrl": "https://github.com/ndrmodapk/ndrtv/releases/download/v8.3/NDR-TV-v8.3-include-channel-indo.apk",
   "apkSize": "8.26MB",
   "changelog": "• Now using ExoPlayer/Media3 instead of Android's built-in video player, which is much more powerful for playing streaming broadcasts, complete with HLS/DASH/RTSP support\n\n• After downloading, please immediately uninstall version v8.2 because this app is signed with a different keystore, so it will conflict if installed",
-  "notes": "• Now using ExoPlayer/Media3 instead of Android's built-in video player, which is much more powerful for playing streaming broadcasts, complete with HLS/DASH/RTSP support\n\n• After downloading, please immediately uninstall version v8.2 because this app is signed with a different keystore, so it will conflict if installed",
+  "notes": "• Menggunakan ExoPlayer/Media3 tidak lagi menggunakan video pemutar bawaan android dimana lebih powerfull untuk menyetel siaran streaming, lengkap dengan dukungan HLS/DASH/RTSP
+• Setelah mendownload segera uninstall Versi v8.2 karena aplikasi ini di sign dengan keystore berbeda jadi akan bentrok jika di install.",
   "notes_en": "• Now using ExoPlayer/Media3 instead of Android's built-in video player, which is much more powerful for playing streaming broadcasts, complete with HLS/DASH/RTSP support\n\n• After downloading, please immediately uninstall version v8.2 because this app is signed with a different keystore, so it will conflict if installed",
-  "whatsNew": "• Now using ExoPlayer/Media3 instead of Android's built-in video player, which is much more powerful for playing streaming broadcasts, complete with HLS/DASH/RTSP support\n\n• After downloading, please immediately uninstall version v8.2 because this app is signed with a different keystore, so it will conflict if installed",
   "forceUpdate": true
 }
