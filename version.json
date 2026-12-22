@@ -12,6 +12,10 @@ Please uninstall v8.2 before installing this version, as it is signed with a dif
   "notes": "• Menanamkan ExoPlayer/Media3 kedalam player, sekarang sudah tidak lagi menggunakan video pemutar bawaan android yang kurang bagus, Exoplayer ini lebih powerfull untuk menyetel siaran streaming, lengkap dengan dukungan fitur HLS/DASH/RTSP
 
 • Setelah mendownload segera uninstall Versi v8.2 yang dulu pernah di install, karena aplikasi ini di sign dengan keystore berbeda jadi akan bentrok jika di install.",
-  "notes_en": "• Now using ExoPlayer/Media3 instead of Android's built-in video player, which is much more powerful for playing streaming broadcasts, complete with HLS/DASH/RTSP support\n\n• After downloading, please immediately uninstall version v8.2 because this app is signed with a different keystore, so it will conflict if installed",
+  "notes_en": "• Integrated ExoPlayer/Media3 for more powerful and stable streaming playback, with full support for HLS, DASH, and RTSP.
+• Replaced the default Android video player for improved performance.
+
+*Important Note:*
+Please uninstall v8.2 before installing this version, as it is signed with a different keystore and may cause an installation conflict.",
   "forceUpdate": true
 }
