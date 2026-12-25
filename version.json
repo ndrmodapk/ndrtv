@@ -1,0 +1,11 @@
+{
+  "appName": "ndrtv",
+  "versionName": "8.6",
+  "versionCode": 123,
+  "apkUrl": "https://github.com/ndrmodapk/ndrtv/releases/download/v8.5/NDR-TV-v8.5-Bonding-release.apk",
+  "apkSize": "8.33MB",
+  "changelog": "Pembaruan aplikasi",
+  "notes": "Pembaruan aplikasi",
+  "notes_en": "Pembaruan aplikasi",
+  "forceUpdate": true
+}
