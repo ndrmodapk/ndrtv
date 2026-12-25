@@ -8,4 +8,5 @@
   "notes": "• Desain full 3D\\n• Perubahan sistem player\\n• Penambahan Youtube Channel\\n• Penambahan add URL Youtube\\n• Auto Sync EPG selain bisa mengganti otomatis channel yang mati, menambahkan EPG otomatis, bisa mendeteksi channel mati dan menghapusnya secara manual\\n• Setelah mengunduh pembaruan ini, mohon uninstall aplikasi jika kamu masih menggunakan v8.3 ke bawah, karena tanda tangan berbeda dengan versi ini kalau di install akan bentrok dan tidak akan bisa di install",
   "notes_en": "• Full 3D design\\n• Player system changes\\n• Added YouTube Channel\\n• Added add YouTube URL\\n• Auto Sync EPG can automatically replace dead channels, add EPG automatically, detect dead channels and delete them manually\\n• After downloading this update, please uninstall the app if you are still using v8.3 or below, because the signature is different from this version. If you install it, it will conflict and won't be able to be installed",
   "forceUpdate": true
+  "minVersionCode": 123
 }
